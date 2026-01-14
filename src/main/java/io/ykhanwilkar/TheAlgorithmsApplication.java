@@ -1,4 +1,4 @@
-package io.ykhanwilkar.thealgorithms;
+package io.ykhanwilkar;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
