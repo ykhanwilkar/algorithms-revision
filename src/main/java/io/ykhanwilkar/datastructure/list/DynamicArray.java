@@ -2,6 +2,7 @@ package io.ykhanwilkar.datastructure.list;
 
 /**
  * Simple implementation of Array List with dynamic resizing.
+ *
  * @param <T>
  */
 public class DynamicArray<T> {
@@ -9,7 +10,7 @@ public class DynamicArray<T> {
     private Object[] array;
     private int size;
     private int capacity;
-    
+
     public DynamicArray() {
         this.capacity = 10;
         this.array = new Object[capacity];
@@ -42,7 +43,7 @@ public class DynamicArray<T> {
     }
 
     private void rearrange(int index) {
-        for (int i = index, j = index + 1; i < size - 1 && j < size; i = i + 2, j = j + 2 ) {
+        for (int i = index, j = index + 1; i < size - 1 && j < size; i = i + 2, j = j + 2) {
             T tmp = (T) array[j];
             array[j] = array[i];
             array[i] = tmp;
@@ -73,5 +74,92 @@ public class DynamicArray<T> {
         }
         return null;
     }
+
+
+    /**
+     * clear()
+     *
+     * containsAll()
+     *
+     * equals()
+     *
+     * isEmpty()
+     *
+     * removeRange()
+     *
+     * replaceAll()
+     *
+     * subList()
+     *
+     * retainAll()
+     * size()
+     *
+     * -----------Linked List-----------------
+     *
+     * getFirst()
+     *
+     * getLast()
+     *
+     * peek()
+     *
+     * poll()
+     *
+     * pop()
+     *
+     * push()
+     *
+     *
+     * retainAll()
+     * size()
+     *
+     *
+     * --------------Set----------------------
+     *
+     * add()
+     * addAll()
+     * clear()
+     * contains()
+     * containsAll()
+     * remove()
+     * removeAll()
+     * retainAll()
+     * size()
+     *
+     * ---------------Stack-------------------
+     *
+     *
+     *
+     *
+     *
+     *
+     *
+     *
+     *
+     *
+     * ------------Queue----------------------
+     * add()
+     *
+     * addLast()
+     *
+     * addFirst()
+     *
+     * contains()
+     *
+     * peek()
+     *
+     * getFirst()
+     *
+     * getLast()
+     *
+     * remove()
+     *
+     * remove(o)
+     *
+     * removeFirstOccurence()
+     *
+     * removeLastOccurence()
+     *
+     * size()
+     */
 
 }
